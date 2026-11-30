@@ -11,7 +11,7 @@ GameObject:
   - component: {fileID: 8154563205334152113}
   - component: {fileID: 3729799763650597151}
   - component: {fileID: 2293896180385100976}
-  m_Layer: 0
+  m_Layer: 8
   m_Name: Spikes_0
   m_TagString: Damage
   m_Icon: {fileID: 0}
@@ -127,7 +127,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: 0, y: -0.008341067}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -137,5 +137,5 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.17, y: 0.1}
+  m_Size: {x: 0.17, y: 0.08331786}
   m_EdgeRadius: 0

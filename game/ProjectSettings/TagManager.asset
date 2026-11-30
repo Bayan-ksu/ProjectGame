@@ -5,6 +5,7 @@ TagManager:
   serializedVersion: 3
   tags:
   - Damage
+  - SafeGround
   layers:
   - Default
   - TransparentFX
@@ -12,9 +13,9 @@ TagManager:
   - 
   - Water
   - UI
-  - 
-  - 
-  - 
+  - Player
+  - Ground
+  - Spikes
   - 
   - 
   - 
